@@ -3,7 +3,7 @@ resolver = "3"
 members = ["runtime", "workflows/*"]
 
 [workspace.dependencies]
-lightflow = { version = "0.1.4", path = "../.." }
+lightflow = { version = "0.2.0", path = "../.." }
 lightflow-std-runtime = { version = "0.1.0", path = "runtime" }
 png = "0.18.1"
 regex = "1.12.2"
